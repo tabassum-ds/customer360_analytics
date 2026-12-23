@@ -74,6 +74,4 @@ customer360_analytics/
 
 ---
 
-## Author
-**Umme Safrana Tabassum**  
-Aspiring Data Scientist & Machine Learning Analyst
+
